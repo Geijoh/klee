@@ -5,7 +5,7 @@ These modifications include:
 *(This is still a work-in-progress. The following may change, shrink, or grow)*
 * Editor-facing Node Names
 * Ability to open referenced Material Functions
-* Material graph inspection and Unreal-style preview-target selection *(pixel rendering is not included)*
+* Material graph inspection and Unreal-style preview-target selection (press W)
 * Node visuals that closer match the UE5 editor
 * Draggable nodes with a reset, and host-facing chrome colours
 * Copying a selection back out as Unreal-pasteable clipboard text
